@@ -1,4 +1,4 @@
-$SourcePath = "\\192.168.13.23\IT\company"  
+$SourcePath = "\\192.168.13.36\IT\company"  
 
 if (!([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
     Write-Host "RUN THE SCRIPT IN ADMIN MODE!!" -ForegroundColor Red
@@ -7,8 +7,8 @@ if (!([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]:
 }
 
 $RegistryPath = "HKLM:\SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters"
-$SourcePath2 = "\\192.168.13.23\IT\company\dlls"
-$SourcePathFonts = "\\192.168.13.23\IT\company\fonts"
+$SourcePath2 = "\\192.168.13.36\IT\company\dlls"
+$SourcePathFonts = "\\192.168.13.36\IT\company\fonts"
 
 if (!(Test-Path $RegistryPath)) {
     New-Item -Path $RegistryPath -Force | Out-Null
